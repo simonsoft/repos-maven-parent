@@ -63,7 +63,17 @@
 		<revision>21.0-SNAPSHOT</revision>
 		<maven.compiler.release>21</maven.compiler.release>
 		<maven.compiler.parameters>true</maven.compiler.parameters>
+		<quarkus.platform.group-id>io.quarkus.platform</quarkus.platform.group-id>
+		<quarkus.platform.artifact-id>quarkus-bom</quarkus.platform.artifact-id>
 		<quarkus.platform.version>3.39.2</quarkus.platform.version>
+		<!-- For libraries that do not import the Quarkus BOM. The first three are the versions
+		     in quarkus-bom ${quarkus.platform.version}: update them together with it.
+		     The names are those of the 11.x parents, which child POMs still reference. -->
+		<jakarta-inject-version>2.0.1</jakarta-inject-version>
+		<slf4j-version>2.0.18</slf4j-version>
+		<mockito-version>5.21.0</mockito-version>
+		<junit-version>4.13.2</junit-version>
+		<logback-version>1.5.38</logback-version>
 		<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
 		<project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
 		<compiler-plugin.version>3.14.0</compiler-plugin.version>
